@@ -58,7 +58,7 @@ if (contactForm) {
             return;
         }
 
-        const yourEmail = "your.email@example.com";
+        const yourEmail = "email@example.com";
 
         const subject = encodeURIComponent("Portfolio Contact Message");
 
